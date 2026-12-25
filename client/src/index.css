@@ -458,7 +458,7 @@ textarea {
 .insight-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.65rem; }
 .insight-list li { border-top: 1px solid #f1f5f9; padding-top: 0.6rem; display: grid; gap: 0.1rem; }
 .insight-list strong { color: #334155; font-size: 0.72rem; font-weight: 800; line-height: 1.6; }
-.insight-list small { color: var(--app-muted); font-size: 0.66rem; line-height: 1.7; }
+.insight-list small { color: var(--app-muted); font-size: 0.66rem; line-height: 1.7; white-space: pre-wrap; overflow-wrap: break-word; }
 .leaderboard-empty-inline { margin: 0; color: #94a3b8; font-size: 0.72rem; line-height: 1.8; }
 .leaderboard-empty,.leaderboard-loading { padding: 1.3rem; border: 1px dashed #cbd5e1; border-radius: 12px; background: #fff; text-align: center; color: var(--app-muted); font-size: 0.78rem; }
 .rankings-panel { padding: 1.1rem 1.2rem; }
