@@ -201,7 +201,7 @@ export default function Leaderboard({ onOpenReport }) {
           renderItem={(item) => <><strong>{item.committeeName} · {getScoreBadge(item.overallScore).text}</strong><small>{item.issues.length ? item.issues.join('، ') : 'راجع التقرير مع اللجنة لتحديد الخطوة التالية.'}</small></>}
         />
         <InsightPanel
-          title="تنبيهات مسجلة"
+          title="تنبيهات مسجلة (Warning)"
           icon="fa-triangle-exclamation"
           tone="tone-red"
           items={data.insights.warnings}
@@ -209,7 +209,7 @@ export default function Leaderboard({ onOpenReport }) {
           renderItem={(item) => <><strong>{item.committeeName}</strong><small>{item.warnings}</small></>}
         />
         <InsightPanel
-          title="حالات مراجعة مسجلة"
+          title="حالات مراجعة مسجلة (Filteration)"
           icon="fa-magnifying-glass-chart"
           tone="tone-blue"
           items={data.insights.filtering}
